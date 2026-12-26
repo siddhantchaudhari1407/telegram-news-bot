@@ -1,15 +1,5 @@
 {
   "seen_article_ids": [
-    "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWG5YSXVDbGlSRl9qcW5uZ0hpaTNfbXpxcnJ0cnE4c2g3LVRZSHRXNmt5ZHV6dl9sbENFTm5SRjN1Sk1nYnhkaENXTy03Q1FKSVRhVF8tdjJrVUs4cEE4WWhpa0tqUndwOENPVUlPUGl6RW5HWDNaZElFZmN6V1hVMlR0MFNCWHlJRkVfQjFMcm5QeEdwUXplLWE0cFY5S0dUTjlicjZCMi1sSEpqVkZKNHNxUGI2M2tOZkIyb3lVTHpfUEVsM09TUUFPclZ0TGJGcm5fQl9pNm5SYmtNc1dCS0tfZTlJVmg1M3JSRG5uLTlVWTd4OE10M3RndzQyMTZkX0HSAYgCQVVfeXFMUEtUNzRqbGxIV1hDckxtTUpkNHdKeUtuQmlVa3RLb2NnektpZUR1UlhOVmNmNFIzakxMV0tiNGo3NmV4THJFRG9obHpMVXE0SXozTEcwTUtOeFhwQlhlLTZDbHN5eWhadHh6bmk2OVk1STNlLXpSdDNWY2V0LUwtNU90c0dib1J5Wm41b29Tdzk4Q2FwN2tHS25pbDNpeUNjdXpIdlZZbUMyck9sSzVIOFdDMGlveEZCem9oSlQzOGdYbnNEdkJ3WHpJdzE5RzhMNE85cjlnVnk1SkpYR1c5d0w4Ul9LbXRXZ0Z2MTN4WW9VOGk2d2FfQ2Y1cU9rQ2ZDQUZ5bW1JM2cy?oc=5",
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLXNMckE5V1c0cnhuMHRhdmhfMGJUdkx1N1hHU2RDTWJETm9pYUc3azl4TTBmNEp1MVJRQ2xkTW53bkN6OGVFakdZQjY0N19MUmoyTG80QUx0Ylg3NHBmOFdMR1BudGlaVDBZZktxTVlPSExKaGNKQkNjWGk5Q2Z3dXhxVmhtTC1OWFJMamlZV0FENUx2bXYzOTJEaDNwVmpVUklqQkFpbHlsTDNQYUNqSXlCR2tfZm4zM0RWWExIT2VRd1NHTS1WTGpMa1FVelFmalltQ0ZLUEV0SzIza2tQUzVad3l6TEHSAe4BQVVfeXFMT1J5Y2xpZ0xFZk5pU0poZ2trcXRuTUFhTFpZa0RlWUZ5TlZLSDlWYkRaVEZxeE1iUU5HNFU3clliTjRZNmFHNGY3RG5hMlp5NWFuWGFkNjZicEdIUnRlR0E2UEVmcVdkeVpHOXpKYnZqa25JSG9NSjJPc3BndnRaVTNpNUpueU1fWDZ2dERsaE9acFQ4NDJMMS1DTmd5UHl3cjdHcGdWVm96RS1iR3RCTUFmb2F6NGtlcmpmeGw3WUtLeWRNSTZSbVgxNGRsbnlZcHRMVXowaGhtN2JxV1hfTHJRdzJrZFZkYTFJZmZUZw?oc=5",
-    "CBMiZEFVX3lxTE1ZdlJOdUVHdE5EaWVGWGdUd2ZKd0xtak1JbTJ5VUZWd0otVUFVR0UtY2E5bkpsUnl6ZW5JZnpIZXJRMVFmeHE2eU1Yb0JTT25YTGZ2b1phRHVpTFBlRGU3em1CcS0",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZdlJOdUVHdE5EaWVGWGdUd2ZKd0xtak1JbTJ5VUZWd0otVUFVR0UtY2E5bkpsUnl6ZW5JZnpIZXJRMVFmeHE2eU1Yb0JTT25YTGZ2b1phRHVpTFBlRGU3em1CcS0?oc=5",
-    "CBMixgFBVV95cUxPYlRiMzhRNEtjdWZSUFBiR2NaVlp6X3hqR3BLYmx5eUYzLVNvNHVHd05kOTVFNUR1Qkl5UEstRGozYnl6dS1BV2wtd2gxZC1wSlRaZ0JvVEhKczNkUldFbFZ1YnY0OVYxcmxPT2I0VlQ2X29JNGpaeW5scEZUOEV2Umx5cTdfRl9vNFFuRVZoNmhCZDVmVUQ4UmJlaVlhbXhPNnF0U3E1aWVTTmFxcEZOYjJpa09KanUwNlpmWmhfZXpvcGdDREE",
-    "article-71734380",
-    "article-71734131",
-    "article-71734297",
-    "article-71734456",
-    "article-71733781",
     "article-71734232",
     "article-71734293",
     "CBMi3wFBVV95cUxQdXhaZk0ycEZ5MDRNaTdxa0daUm4zOXlYWUZmcThIWVZTekRXOWF1Sm5xOVlhdFFxWDRqbnJOS0hSblRSZUhlRkJwOTdtMTZjc1VIdVpHWmpoWHR0czZsWERaaGRycjc5NFBmd1FmVkdLZjVzc2tWY0NfUmNaYmtrYWhWTDhfRmgyR24xRVJHd3U2dS1pbEtkNFNJME5INEFlRDUxUm42M3JLUmF3cjhMdnZaRzdUdUF4eHNJbnlBRG82MXBuREptU01wV3VkcU1hVnBBbXBTbWtsSlVzQktF0gHkAUFVX3lxTE1aWW4wRmRKeWhXUnZSVnlOR1FuWVE2ektqOGhpbGJrN3Q3dzBSTDZ4XzNsc2FUX0tGd25xUkczbmhHZGtWMFpzUzJtQVVjcDJrcGl6SzF6RXBOellodG42Vl9ONkN6bk9tSm5XTU9naUx2OEQ0S1dWWHlIWHp3Y1I5WWZHVmtURGVEdi1yRTJGWDhTV2NPaUxNX2xsRGVXcXFWY2NfWFd1U1d6OWtMWlZHSUhmUzEzZWRrRG81a2VvUWxNaUVNX19jaFFYRUJSNWp3MllXcXdFLU8wMkVUSGk0LUNTYg",
@@ -4999,11 +4989,21 @@
     "CBMi0gFBVV95cUxNMkIzdUthZXRQNzN6MWxBLWV2V2ZjWHdpdmVPOURyR3hxWHFWYjUyRHhoZXNiZEttcHNwU080cEVWR054ZEpURU9kUEh0cVQ1YVJtdFRLZ3BYbllrRTJ1dmtpYTAxY003QVR6dTRaZWNzUGpxS3g5eGE1LXM5RzR6Q0NGM1hteml0cDNEeW9MX3RMOUN2VGJ1d09xdDFOWXAyMllwR0RGcXBoOVRNazlKUklENTBSUG4yQmxjejRzTHkwdHFRNHViY2NYOGdaUW9FUEHSAdcBQVVfeXFMUEdtd0NMa2NhSGpFcVpvMzYzRlBkQU1yYjd5R01oLUw4SlFQQnpuWHhCc1JhNE9vazZzVVJMcm44S0hqeTFORjRmZjE5LThHQUNMQU9OS0owZVlDMFpabGN2SDNRUjNhT3Z2TFNmOXRTQkdwYzMzYWg2b0JJdzRoT3JVRW5LdVZFcWo2WjdtWUJqTzVRc0ZoWlV3WEZMMjluWUg4RHM5SXFTOXZqZGhzQThjYkJhV3BXZ0tlZll1aVg0UWlLUnZkQTVxTWxLWlRvN3lkUHg5S1U",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMkIzdUthZXRQNzN6MWxBLWV2V2ZjWHdpdmVPOURyR3hxWHFWYjUyRHhoZXNiZEttcHNwU080cEVWR054ZEpURU9kUEh0cVQ1YVJtdFRLZ3BYbllrRTJ1dmtpYTAxY003QVR6dTRaZWNzUGpxS3g5eGE1LXM5RzR6Q0NGM1hteml0cDNEeW9MX3RMOUN2VGJ1d09xdDFOWXAyMllwR0RGcXBoOVRNazlKUklENTBSUG4yQmxjejRzTHkwdHFRNHViY2NYOGdaUW9FUEHSAdcBQVVfeXFMUEdtd0NMa2NhSGpFcVpvMzYzRlBkQU1yYjd5R01oLUw4SlFQQnpuWHhCc1JhNE9vazZzVVJMcm44S0hqeTFORjRmZjE5LThHQUNMQU9OS0owZVlDMFpabGN2SDNRUjNhT3Z2TFNmOXRTQkdwYzMzYWg2b0JJdzRoT3JVRW5LdVZFcWo2WjdtWUJqTzVRc0ZoWlV3WEZMMjluWUg4RHM5SXFTOXZqZGhzQThjYkJhV3BXZ0tlZll1aVg0UWlLUnZkQTVxTWxLWlRvN3lkUHg5S1U?oc=5",
     "CBMi3wFBVV95cUxQZk5MUW9vQmdFRUQwM3dGQjFNZjBlOVVLWXJybDVCSTNRZHlhUXZWdFdLRksyejUwZ3pCYjlTXzRfa2NpUXRoQVVnYmgyQ3hXaUtPY2Q4cjk4el94VHBVQ0JBcnZzUFYtamswUGM5SjNsZHBzM2RfMXJ0U0dmRFA2QnBVci0yRTVseHpaT0xhOFNmY1hHR1UzUUdjSnFKd3Y2TE1ha1cwMW15aTY3aTV4ano4ZXJzNmtSQ2ZRR0haM21aeHZNQkVoMFowb3BranZNTmxmVlZZWlgyWWQ1ZmxB0gHkAUFVX3lxTE9KbEJydkc0U0dfZlpNTERoZG5sSkR6UWpuVG9SZl9ySlBaYm5hX2lJejFFcE5MMTZvaXVzVm9LekZRRnBKS3htV3dSVEU2SW56M192QkNENUc3WFpmenFidG1wYWRiOEtVZnlVUGctc2VpclZZY09wYUdtN09lUklYWXdrdlA1aWZjRlJTYXpmc3U0NWNmSk5hUlhVU0IzeVVGdjQ5VXNJUUFKN3o4enU2YXBEOHVpWjk2SWdpTnFBT0l6bnVEdnBFV21na08wVmtMQkRYeW0wdDY2OWF3dGFhMnlyag",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZk5MUW9vQmdFRUQwM3dGQjFNZjBlOVVLWXJybDVCSTNRZHlhUXZWdFdLRksyejUwZ3pCYjlTXzRfa2NpUXRoQVVnYmgyQ3hXaUtPY2Q4cjk4el94VHBVQ0JBcnZzUFYtamswUGM5SjNsZHBzM2RfMXJ0U0dmRFA2QnBVci0yRTVseHpaT0xhOFNmY1hHR1UzUUdjSnFKd3Y2TE1ha1cwMW15aTY3aTV4ano4ZXJzNmtSQ2ZRR0haM21aeHZNQkVoMFowb3BranZNTmxmVlZZWlgyWWQ1ZmxB0gHkAUFVX3lxTE9KbEJydkc0U0dfZlpNTERoZG5sSkR6UWpuVG9SZl9ySlBaYm5hX2lJejFFcE5MMTZvaXVzVm9LekZRRnBKS3htV3dSVEU2SW56M192QkNENUc3WFpmenFidG1wYWRiOEtVZnlVUGctc2VpclZZY09wYUdtN09lUklYWXdrdlA1aWZjRlJTYXpmc3U0NWNmSk5hUlhVU0IzeVVGdjQ5VXNJUUFKN3o4enU2YXBEOHVpWjk2SWdpTnFBT0l6bnVEdnBFV21na08wVmtMQkRYeW0wdDY2OWF3dGFhMnlyag?oc=5"
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZk5MUW9vQmdFRUQwM3dGQjFNZjBlOVVLWXJybDVCSTNRZHlhUXZWdFdLRksyejUwZ3pCYjlTXzRfa2NpUXRoQVVnYmgyQ3hXaUtPY2Q4cjk4el94VHBVQ0JBcnZzUFYtamswUGM5SjNsZHBzM2RfMXJ0U0dmRFA2QnBVci0yRTVseHpaT0xhOFNmY1hHR1UzUUdjSnFKd3Y2TE1ha1cwMW15aTY3aTV4ano4ZXJzNmtSQ2ZRR0haM21aeHZNQkVoMFowb3BranZNTmxmVlZZWlgyWWQ1ZmxB0gHkAUFVX3lxTE9KbEJydkc0U0dfZlpNTERoZG5sSkR6UWpuVG9SZl9ySlBaYm5hX2lJejFFcE5MMTZvaXVzVm9LekZRRnBKS3htV3dSVEU2SW56M192QkNENUc3WFpmenFidG1wYWRiOEtVZnlVUGctc2VpclZZY09wYUdtN09lUklYWXdrdlA1aWZjRlJTYXpmc3U0NWNmSk5hUlhVU0IzeVVGdjQ5VXNJUUFKN3o4enU2YXBEOHVpWjk2SWdpTnFBT0l6bnVEdnBFV21na08wVmtMQkRYeW0wdDY2OWF3dGFhMnlyag?oc=5",
+    "article-71858931",
+    "https://www.thehindu.com/news/national/karnataka/double-murder-in-bailhongal-two-history-sheeters-taken-into-custody/article71858931.ece",
+    "article-71858737",
+    "https://www.thehindu.com/news/national/odisha/naveen-patnaik-accuses-bjp-of-compromising-odishas-interests-says-bjd-will-return-to-power-in-2029/article71858737.ece",
+    "article-71859042",
+    "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece",
+    "article-71858757",
+    "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-murder-case-severed-head-of-it-employee-retrieved-from-valankulam-lake/article71858757.ece",
+    "article-71858745",
+    "https://www.thehindu.com/news/national/kerala/tirupati-model-system-required-in-sabarimala-says-kc-venugopal/article71858745.ece"
   ],
-  "last_poll_time": "2026-12-26T06:02:03",
+  "last_poll_time": "2026-12-26T12:51:26",
   "today_date": "2026-12-26",
-  "posted_today_count": 10,
+  "posted_today_count": 14,
   "seen_headlines": [
     "Akasa Air starts phased transfer of Mumbai\u2013Jeddah ops to Navi Mumbai - Asian Aviation",
     "Market Talk: Fed rate decision 'didn't line up' with Warsh's comments - Reuters",
@@ -5859,6 +5859,10 @@
     "Bombay High Court permits woman to end 23-week pregnancy",
     "Kim Kardashian's 100-carat Lorraine Schwartz diamond necklace worth around \u20b913.5 crore steals the show at lavish Christmas bash | Fashion Trends - Hindustan Times",
     "Rajasthan Bus Accident: 3 Killed As Roadways Bus Catches Fire After Crash | Hindustan Times - Hindustan Times",
-    "Himachal CM Sukhvinder Singh Sukhu Interacts With People At Shimla Winter Carnival | Hindustan Times - Hindustan Times"
+    "Himachal CM Sukhvinder Singh Sukhu Interacts With People At Shimla Winter Carnival | Hindustan Times - Hindustan Times",
+    "Naveen Patnaik accuses BJP of compromising Odisha\u2019s interests, says BJD will return to power in 2029",
+    "IPA opposes data exclusivity, warns of delays in affordable generic medicines",
+    "Coimbatore murder case: Severed head of IT employee retrieved from Valankulam Lake",
+    "Tirupati model system required in Sabarimala, says K.C. Venugopal"
   ]
 }
